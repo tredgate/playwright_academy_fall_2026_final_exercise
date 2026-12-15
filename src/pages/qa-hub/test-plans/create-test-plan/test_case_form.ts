@@ -71,12 +71,12 @@ export class TestCaseForm {
     testStep1ExpectedResult: string,
   ) {
     await test.step("Fill Test Case Form", async () => {
-      this.fillName(testCaseName);
-      this.selectPriorityByLabel(testCasePriorityName);
-      this.fillDescription(testCaseDescription);
-      this.fillPreconditons(preconditons);
-      this.fillStep1Action(testStep1Action);
-      this.fillStep1ExpectedResult(testStep1ExpectedResult);
+      await this.fillName(testCaseName);
+      await this.selectPriorityByLabel(testCasePriorityName);
+      await this.fillDescription(testCaseDescription);
+      await this.fillPreconditons(preconditons);
+      await this.fillStep1Action(testStep1Action);
+      await this.fillStep1ExpectedResult(testStep1ExpectedResult);
     });
     return this;
   }
